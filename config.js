@@ -1,6 +1,6 @@
 /* Sirf yahan badlo: naam, shabd, file names. Apne shabdon me likho, wahi sabse achha lagega. */
 window.CFG={
- her:"Her Name", me:"Your Name",
+ her:"bettu", me:"Your pglu ",
  music:"media/music.mp3",
  gifs:{intro:"media/1000066186.png",sorry:"media/1000066195.gif",love:"media/1000066185.gif",final:"media/1000066158.gif"},
  sorry:["I raised my voice at you yesterday, and I am so sorry.","You didn't deserve that. Not even for a second.","I was wrong, and it hurts me that I hurt the person I love the most."],
